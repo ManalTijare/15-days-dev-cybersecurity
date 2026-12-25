@@ -1,0 +1,660 @@
+log_id,timestamp,username,ip_address,event_type,status,device,operating_system,location,description
+1001,2026-12-01 07:12:33,user09,198.51.100.18,login,Success,Mobile,Android,Mumbai,Session started
+1002,2026-12-01 07:18:53,user09,198.51.100.18,FILE_ACCESS,SUCCESS,Mobile,Android,Mumbai,Opened meeting notes
+1003,2026-12-01 07:49:08,user09,198.51.100.18,LOGOUT,SUCCESS,Mobile,Android,Mumbai,Session ended
+1004,2026-12-01 08:28:29,user07,198.51.100.16,LOGIN,FAILED,Mobile,Android,Nagpur,Sign-in rejected
+1005,2026-12-01 08:28:48,user07,198.51.100.16,LOGIN,FAILED,Mobile,Android,Nagpur,Sign-in rejected
+1006,2026-12-01 08:29:02,user07,198.51.100.16,LOGIN,SUCCESS,Mobile,Android,Nagpur,Session started
+1007,2026-12-01 09:13:21,user07,198.51.100.16,LOGOUT,SUCCESS,Mobile,,Nagpur,Session ended
+1008,2026-12-01 10:34:45,user08,192.0.2.17,LOGIN,SUCCESS,Laptop,macOS,Pune,Session started
+1009,2026-12-01 10:45:13,user08,192.0.2.17,PASSWORD_CHANGE,SUCCESS,Laptop,macOS,Pune,Password updated
+1010,2026-12-01 10:45:45,user08,192.0.2.17,FILE_ACCESS,SUCCESS,Laptop,macOS,Pune,Opened meeting notes
+1011,2026-12-01 10:54:46,user10,192.0.2.19,LOGIN,SUCCESS,Desktop,Linux,Indore,Session started
+1012,2026-12-01 11:55:06,user08,192.0.2.17,LOGOUT,Success,Laptop,macOS,Pune,Session ended
+1013,2026-12-01 12:11:50,user02,203.0.113.11,LOGIN,SUCCESS,Mobile,Android,Pune,Session started
+1014,2026-12-01T12:13:13,user10,192.0.2.19,logout,SUCCESS,Desktop,Linux,Indore,Session ended
+1015,2026-12-01 12:31:14,user02,203.0.113.11,FILE_ACCESS,SUCCESS,Mobile,Android,Pune,Opened meeting notes
+1016,2026-12-01 13:11:08,user04,203.0.113.13,LOGIN,FAILED,Laptop,macOS,Indore,Sign-in rejected
+1017,2026-12-01 13:11:39,user04,203.0.113.13,LOGIN,FAILED,Laptop,macOS,Indore,Sign-in rejected
+1018,2026-12-01 13:11:54,user04,203.0.113.13,LOGIN,SUCCESS,Laptop,macOS,Indore,Session started
+1019,2026-12-01 13:37:44,user01,192.0.2.10,LOGIN,FAILED,Desktop,Linux,Nagpur,Sign-in rejected
+1020,2026-12-01 13:38:03,user01,192.0.2.10,LOGIN,FAILED,Desktop,Linux,Nagpur,Sign-in rejected
+1021,2026-12-01 13:38:15,user01,192.0.2.10,LOGIN,FAILED,Desktop,Linux,Nagpur,Sign-in rejected
+1022,2026-12-01 13:38:45,user01,192.0.2.10,LOGIN,FAILED,Desktop,Linux,Nagpur,Sign-in rejected
+1023,01/12/2026 13:39,user01,192.0.2.10,ACCOUNT_LOCK,Success,Desktop,Linux,Nagpur,Account temporarily locked
+1024,2026-12-01 13:56:20,user12,203.0.113.21,LOGIN,SUCCESS,Mobile,iOS,Chennai,Session started
+1025,2026-12-01 14:02:11,user11,203.0.113.20,LOGIN,FAILED,Laptop,macOS,Delhi,Sign-in rejected
+1026,2026-12-01 14:02:20,user11,203.0.113.20,LOGIN,FAILED,,macOS,Delhi,Sign-in rejected
+1027,2026-12-01 14:02:51,user11,203.0.113.20,login,SUCCESS,Laptop,macOS,Delhi,Session started
+1028,2026-12-01 14:08:30,user02,203.0.113.11,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1029,2026-12-01 14:15:38,user12,203.0.113.21,FILE_ACCESS,SUCCESS,Mobile,iOS,Chennai,Read inventory list
+1030,2026-12-01 14:21:10,user11,203.0.113.20,FILE_ACCESS,SUCCESS,Laptop,macOS,Delhi,Read inventory list
+1031,2026-12-01 14:28:59,user05,198.51.100.14,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1032,2026-12-01 14:29:28,user05,198.51.100.14,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1033,2026-12-01 14:29:42,user05,198.51.100.14,LOGIN,SUCCESS,Mobile,iOS,Delhi,Session started
+1034,2026-12-01 14:39:03,user05,198.51.100.14,FILE_ACCESS,Success,Mobile,iOS,Delhi,Opened meeting notes
+1035,2026-12-01 14:40:18,user04,203.0.113.13,LOGOUT,SUCCESS,Laptop,macOS,Indore,Session ended
+1036,2026-12-01 15:16:30,user11,203.0.113.20,LOGOUT,SUCCESS,Laptop,macOS,Delhi,Session ended
+1037,2026-12-01 15:27:13,user05,198.51.100.14,LOGOUT,SUCCESS,Mobile,iOS,Delhi,Session ended
+1038,2026-12-01 15:28:31,user03,198.51.100.12,LOGIN,FAILED,Mobile,iOS,Mumbai,Sign-in rejected
+1039,2026-12-01 15:29:05,user03,198.51.100.12,LOGIN,SUCCESS,Mobile,iOS,Mumbai,Session started
+1040,2026-12-01 15:40:07,user06,198.51.100.15,login,SUCCESS,Laptop,macOS,Chennai,Session started
+1041,2026-12-01 15:45:26,user03,198.51.100.12,FILE_ACCESS,SUCCESS,Mobile,iOS,Mumbai,Viewed lab schedule
+1042,2026-12-01 15:57:16,user06,198.51.100.15,FILE_ACCESS,SUCCESS,Laptop,macOS,Chennai,Opened meeting notes
+1043,2026-12-01 15:59:10,user12,203.0.113.21,LOGOUT,SUCCESS,Mobile,iOS,Chennai,Session ended
+1044,2026-12-01 16:39:48,user03,198.51.100.12,LOGOUT,SUCCESS,Mobile,iOS,Mumbai,Session ended
+1045,2026-12-01 17:24:48,user06,198.51.100.15,LOGOUT,Success,Laptop,,Chennai,Session ended
+1046,2026-12-02 07:55:04,user23,203.0.113.32,LOGIN,SUCCESS,Mobile,iOS,Delhi,Session started
+1047,2026-12-02 08:07:33,user23,203.0.113.32,FILE_ACCESS,SUCCESS,Mobile,iOS,Delhi,Read inventory list
+1048,2026-12-02 08:56:45,user23,203.0.113.32,LOGOUT,SUCCESS,Mobile,iOS,Delhi,Session ended
+1049,2026-12-02 09:32:23,user20,192.0.2.29,LOGIN,SUCCESS,Laptop,macOS,Pune,Session started
+1050,2026-12-02 09:36:55,user20,192.0.2.29,FILE_ACCESS,SUCCESS,Laptop,macOS,Pune,Viewed lab schedule
+1051,2026-12-02 10:15:07,user20,192.0.2.29,LOGOUT,SUCCESS,Laptop,macOS,Pune,Session ended
+1052,2026-12-02 10:53:12,user17,192.0.2.26,LOGIN,SUCCESS,Laptop,macOS,Delhi,Session started
+1053,2026-12-02T11:02:45,user17,192.0.2.26,file_access,SUCCESS,Laptop,macOS,Delhi,Opened meeting notes
+1054,02/12/2026 11:49,user22,192.0.2.31,LOGIN,FAILED,Laptop,macOS,Indore,Sign-in rejected
+1055,2026-12-02 11:49:45,user22,192.0.2.31,LOGIN,FAILED,Laptop,macOS,Indore,Sign-in rejected
+1056,2026-12-02 11:50:18,user22,192.0.2.31,LOGIN,Success,Laptop,macOS,Indore,Session started
+1057,2026-12-02 11:58:50,user22,192.0.2.31,PASSWORD_CHANGE,SUCCESS,Laptop,macOS,Indore,Password updated
+1058,2026-12-02 12:29:10,user17,192.0.2.26,LOGOUT,SUCCESS,Laptop,macOS,Delhi,Session ended
+1059,2026-12-02 12:34:50,user18,192.0.2.27,LOGIN,FAILED,Laptop,Windows,Chennai,Sign-in rejected
+1060,2026-12-02 12:35:03,user18,192.0.2.27,LOGIN,FAILED,Laptop,Windows,Chennai,Sign-in rejected
+1061,2026-12-02 12:35:33,user18,192.0.2.27,LOGIN,FAILED,Laptop,Windows,Chennai,Sign-in rejected
+1062,2026-12-02 12:35:45,user18,192.0.2.27,LOGIN,FAILED,Laptop,Windows,Chennai,Sign-in rejected
+1063,2026-12-02 12:36:09,user18,192.0.2.27,ACCOUNT_LOCK,SUCCESS,Laptop,Windows,Chennai,Account temporarily locked
+1064,2026-12-02 12:58:08,user22,192.0.2.31,LOGOUT,SUCCESS,Laptop,macOS,Indore,
+1065,2026-12-02 15:17:46,user14,198.51.100.23,LOGIN,SUCCESS,Laptop,macOS,Pune,Session started
+1066,2026-12-02 15:22:18,user14,198.51.100.23,file_access,SUCCESS,Laptop,macOS,Pune,Opened meeting notes
+1067,2026-12-02 15:29:31,user14,198.51.100.23,LOGOUT,Success,Laptop,macOS,Pune,Session ended
+1067,2026-12-02 15:29:31,user14,198.51.100.23,LOGOUT,Success,Laptop,macOS,Pune,Session ended
+1068,2026-12-02 15:47:22,user21,198.51.100.30,LOGIN,SUCCESS,Laptop,Windows,Mumbai,Session started
+1069,2026-12-02 15:55:52,user21,198.51.100.30,FILE_ACCESS,SUCCESS,Laptop,Windows,Mumbai,Viewed lab schedule
+1070,2026-12-02 16:00:52,user19,203.0.113.28,LOGIN,SUCCESS,Mobile,Android,Nagpur,Session started
+1071,2026-12-02 16:41:24,user21,198.51.100.30,LOGOUT,SUCCESS,Laptop,Windows,Mumbai,Session ended
+1072,2026-12-02 16:42:35,user13,203.0.113.22,LOGIN,SUCCESS,Mobile,Android,Nagpur,Session started
+1073,2026-12-02 17:31:23,user19,203.0.113.28,LOGOUT,SUCCESS,Mobile,Android,Nagpur,Session ended
+1074,2026-12-02 18:08:15,user16,198.51.100.25,LOGIN,FAILED,Mobile,Android,Indore,Sign-in rejected
+1075,2026-12-02 18:08:33,user16,198.51.100.25,LOGIN,SUCCESS,Mobile,Android,Indore,Session started
+1076,2026-12-02 18:18:01,user13,203.0.113.22,LOGOUT,SUCCESS,Mobile,Android,Nagpur,Session ended
+1077,2026-12-02 18:47:50,user24,198.51.100.33,LOGIN,FAILED,Mobile,iOS,Chennai,Sign-in rejected
+1078,2026-12-02 18:48:14,user24,198.51.100.33,LOGIN,Failed,Mobile,iOS,Chennai,Sign-in rejected
+1079,2026-12-02 18:48:35,user24,198.51.100.33,login,SUCCESS,Mobile,iOS,Chennai,Session started
+1080,2026-12-02 18:51:03,user24,198.51.100.33,FILE_ACCESS,SUCCESS,Mobile,iOS,Chennai,Opened meeting notes
+1081,2026-12-02 18:57:11,user15,198.51.100.24,LOGIN,FAILED,Desktop,Linux,Mumbai,Sign-in rejected
+1082,2026-12-02 18:57:23,user15,198.51.100.24,LOGIN,SUCCESS,Desktop,Linux,Mumbai,Session started
+1083,2026-12-02 19:05:52,user15,198.51.100.24,PASSWORD_CHANGE,SUCCESS,,Linux,Mumbai,Password updated
+1084,2026-12-02 19:06:04,user15,198.51.100.24,FILE_ACCESS,SUCCESS,Desktop,Linux,Mumbai,Opened meeting notes
+1085,02/12/2026 19:18,user24,198.51.100.33,LOGOUT,SUCCESS,Mobile,iOS,Chennai,Session ended
+1086,2026-12-02 19:27:24,user15,198.51.100.24,LOGOUT,SUCCESS,Desktop,Linux,Mumbai,Session ended
+1087,2026-12-02 19:53:41,user16,198.51.100.25,LOGOUT,SUCCESS,Mobile,Android,Indore,Session ended
+1088,2026-12-03 07:52:28,user32,203.0.113.41,LOGIN,FAILED,Laptop,macOS,Pune,Sign-in rejected
+1089,2026-12-03 07:52:53,user32,203.0.113.41,LOGIN,Failed,Laptop,macOS,Pune,Sign-in rejected
+1090,2026-12-03 07:53:18,user32,203.0.113.41,LOGIN,SUCCESS,Laptop,macOS,Pune,Session started
+1091,2026-12-03 08:00:37,user32,203.0.113.41,FILE_ACCESS,SUCCESS,Laptop,macOS,Pune,Opened meeting notes
+1092,2026-12-03T08:42:01,user27,198.51.100.36,login,SUCCESS,Laptop,macOS,Mumbai,Session started
+1093,2026-12-03 08:46:05,user32,203.0.113.41,LOGOUT,SUCCESS,Laptop,macOS,Pune,Session ended
+1094,2026-12-03 08:54:35,user27,198.51.100.36,FILE_ACCESS,SUCCESS,Laptop,macOS,Mumbai,Read inventory list
+1095,2026-12-03 10:05:52,user27,198.51.100.36,LOGOUT,SUCCESS,Laptop,macOS,Mumbai,Session ended
+1096,2026-12-03 10:53:04,user25,203.0.113.34,LOGIN,FAILED,Laptop,macOS,Nagpur,Sign-in rejected
+1097,2026-12-03 10:53:15,user25,203.0.113.34,LOGIN,FAILED,Laptop,macOS,Nagpur,Sign-in rejected
+1098,2026-12-03 10:53:27,user25,203.0.113.34,LOGIN,SUCCESS,Laptop,macOS,Nagpur,Session started
+1099,2026-12-03 11:31:54,user25,203.0.113.34,LOGOUT,SUCCESS,Laptop,macOS,Nagpur,Session ended
+1100,2026-12-03 12:04:00,user33,203.0.113.42,LOGIN,Success,Laptop,Windows,Mumbai,Session started
+1101,2026-12-03 12:21:25,user33,203.0.113.42,FILE_ACCESS,SUCCESS,Laptop,Windows,Mumbai,Read inventory list
+1102,2026-12-03 12:38:53,user33,203.0.113.42,LOGOUT,SUCCESS,Laptop,Windows,Mumbai,
+1103,2026-12-03 12:49:11,user35,203.0.113.44,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1104,2026-12-03 12:49:16,user28,203.0.113.37,LOGIN,FAILED,Laptop,Windows,Indore,Sign-in rejected
+1105,2026-12-03 12:49:34,user35,203.0.113.44,login,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1106,2026-12-03 12:49:37,user28,203.0.113.37,LOGIN,SUCCESS,Laptop,Windows,Indore,Session started
+1107,2026-12-03 12:49:55,user35,203.0.113.44,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1108,2026-12-03 12:50:05,user35,203.0.113.44,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1109,2026-12-03 12:50:32,user35,203.0.113.44,ACCOUNT_LOCK,SUCCESS,Mobile,iOS,Delhi,Account temporarily locked
+1110,2026-12-03 13:45:46,user28,203.0.113.37,LOGOUT,SUCCESS,Laptop,Windows,Indore,Session ended
+1111,2026-12-03 13:57:01,user34,198.51.100.43,LOGIN,Success,Laptop,Windows,Indore,Session started
+1112,2026-12-03 14:27:52,user31,198.51.100.40,LOGIN,SUCCESS,Mobile,Android,Nagpur,Session started
+1113,2026-12-03 14:40:18,user34,198.51.100.43,LOGOUT,SUCCESS,Laptop,Windows,Indore,Session ended
+1114,2026-12-03 14:57:43,user29,198.51.100.38,LOGIN,SUCCESS,Mobile,iOS,Delhi,Session started
+1115,2026-12-03 15:07:53,user29,198.51.100.38,PASSWORD_CHANGE,SUCCESS,Mobile,iOS,Delhi,Password updated
+1116,03/12/2026 15:08,user29,198.51.100.38,FILE_ACCESS,SUCCESS,Mobile,iOS,Delhi,Read inventory list
+1117,2026-12-03 15:37:23,user30,198.51.100.39,LOGIN,FAILED,Desktop,Linux,Chennai,Sign-in rejected
+1118,2026-12-03 15:37:57,user30,198.51.100.39,login,SUCCESS,Desktop,Linux,Chennai,Session started
+1119,2026-12-03 15:46:27,user30,198.51.100.39,FILE_ACCESS,SUCCESS,Desktop,Linux,Chennai,Opened meeting notes
+1120,2026-12-03 15:48:05,user31,198.51.100.40,LOGOUT,SUCCESS,Mobile,Android,Nagpur,Session ended
+1121,2026-12-03 16:13:49,user29,198.51.100.38,LOGOUT,SUCCESS,Mobile,iOS,Delhi,
+1122,2026-12-03 16:41:34,user36,192.0.2.45,LOGIN,Failed,Mobile,Android,Chennai,Sign-in rejected
+1123,2026-12-03 16:41:52,user36,192.0.2.45,LOGIN,FAILED,Mobile,Android,Chennai,Sign-in rejected
+1124,2026-12-03 16:42:26,user36,192.0.2.45,LOGIN,SUCCESS,Mobile,Android,Chennai,Session started
+1125,2026-12-03 16:47:53,user36,192.0.2.45,PASSWORD_CHANGE,SUCCESS,Mobile,Android,Chennai,Password updated
+1126,2026-12-03 16:48:09,user36,192.0.2.45,FILE_ACCESS,SUCCESS,Mobile,Android,Chennai,Opened meeting notes
+1127,2026-12-03 16:57:02,user30,198.51.100.39,LOGOUT,SUCCESS,Desktop,Linux,Chennai,Session ended
+1128,2026-12-03 17:00:19,user36,192.0.2.45,LOGOUT,SUCCESS,Mobile,Android,Chennai,Session ended
+1129,2026-12-03 18:30:42,user26,203.0.113.35,LOGIN,FAILED,Mobile,iOS,Pune,Sign-in rejected
+1130,2026-12-03 18:30:53,user26,203.0.113.35,LOGIN,FAILED,Mobile,iOS,Pune,Sign-in rejected
+1131,2026-12-03T18:31:24,user26,203.0.113.35,login,SUCCESS,Mobile,iOS,Pune,Session started
+1132,2026-12-03 18:36:57,user26,203.0.113.35,FILE_ACCESS,SUCCESS,Mobile,iOS,Pune,Viewed lab schedule
+1133,2026-12-03 19:50:18,user26,203.0.113.35,LOGOUT,Success,Mobile,iOS,Pune,Session ended
+1134,2026-12-04 07:52:05,user02,203.0.113.11,LOGIN,FAILED,Mobile,iOS,Pune,Sign-in rejected
+1135,2026-12-04 07:52:20,user02,203.0.113.11,LOGIN,FAILED,Mobile,iOS,Pune,Sign-in rejected
+1136,2026-12-04 07:52:31,user02,203.0.113.11,LOGIN,SUCCESS,Mobile,iOS,Pune,Session started
+1137,2026-12-04 08:00:43,user02,203.0.113.11,FILE_ACCESS,SUCCESS,Mobile,iOS,Pune,Opened meeting notes
+1138,2026-12-04 08:25:55,user02,203.0.113.11,LOGOUT,SUCCESS,Mobile,iOS,Pune,Session ended
+1139,2026-12-04 08:42:05,user37,203.0.113.46,LOGIN,FAILED,Laptop,macOS,Nagpur,Sign-in rejected
+1140,2026-12-04 08:42:19,user37,203.0.113.46,LOGIN,FAILED,Laptop,macOS,,Sign-in rejected
+1141,2026-12-04 08:42:47,user37,203.0.113.46,LOGIN,SUCCESS,Laptop,macOS,Nagpur,Session started
+1142,2026-12-04 08:53:28,user05,198.51.100.14,LOGIN,SUCCESS,Laptop,macOS,Delhi,Session started
+1143,2026-12-04 09:05:51,user05,198.51.100.14,FILE_ACCESS,SUCCESS,Laptop,macOS,Delhi,Opened meeting notes
+1144,2026-12-04 09:17:04,user37,203.0.113.46,logout,Success,Laptop,macOS,Nagpur,Session ended
+1145,2026-12-04 10:21:21,user05,198.51.100.14,LOGOUT,SUCCESS,Laptop,macOS,Delhi,Session ended
+1146,2026-12-04 10:26:44,user08,192.0.2.17,LOGIN,SUCCESS,Desktop,Linux,Pune,Session started
+1147,04/12/2026 10:46,user08,192.0.2.17,FILE_ACCESS,SUCCESS,Desktop,Linux,Pune,Opened meeting notes
+1148,2026-12-04 11:58:08,user04,192.0.2.13,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1149,2026-12-04 11:58:33,user04,192.0.2.13,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1150,2026-12-04 11:58:51,user04,192.0.2.13,LOGIN,SUCCESS,Mobile,iOS,Indore,Session started
+1151,2026-12-04 12:03:18,user38,192.0.2.47,LOGIN,SUCCESS,Desktop,Linux,Pune,Session started
+1152,2026-12-04 12:03:20,user08,192.0.2.17,LOGOUT,SUCCESS,Desktop,Linux,Pune,Session ended
+1153,2026-12-04 12:17:16,user04,192.0.2.13,FILE_ACCESS,SUCCESS,Mobile,iOS,Indore,Read inventory list
+1154,2026-12-04 12:19:50,user38,192.0.2.47,FILE_ACCESS,SUCCESS,Desktop,Linux,Pune,Viewed lab schedule
+1155,2026-12-04 12:28:20,user01,203.0.113.10,LOGIN,Failed,Desktop,Linux,Nagpur,Sign-in rejected
+1156,2026-12-04 12:28:34,user01,203.0.113.10,LOGIN,FAILED,Desktop,Linux,Nagpur,Sign-in rejected
+1157,2026-12-04 12:28:59,user01,203.0.113.10,login,SUCCESS,Desktop,Linux,Nagpur,Session started
+1158,2026-12-04 12:44:20,user01,203.0.113.10,FILE_ACCESS,SUCCESS,Desktop,Linux,Nagpur,Viewed lab schedule
+1159,2026-12-04 12:49:40,user04,192.0.2.13,LOGOUT,SUCCESS,Mobile,,Indore,Session ended
+1160,2026-12-04 13:39:19,user38,192.0.2.47,LOGOUT,SUCCESS,Desktop,Linux,Pune,Session ended
+1161,2026-12-04 13:45:38,user01,203.0.113.10,LOGOUT,SUCCESS,Desktop,Linux,Nagpur,Session ended
+1162,2026-12-04 14:35:44,user40,198.51.100.49,LOGIN,FAILED,Laptop,Windows,Indore,Sign-in rejected
+1163,2026-12-04 14:36:03,user40,198.51.100.49,LOGIN,FAILED,Laptop,Windows,Indore,Sign-in rejected
+1164,2026-12-04 14:36:33,user40,198.51.100.49,LOGIN,SUCCESS,Laptop,Windows,Indore,Session started
+1164,2026-12-04 14:36:33,user40,198.51.100.49,LOGIN,SUCCESS,Laptop,Windows,Indore,Session started
+1165,2026-12-04 14:45:40,user07,198.51.100.16,LOGIN,SUCCESS,Desktop,Linux,Nagpur,Session started
+1166,2026-12-04 15:01:50,user07,198.51.100.16,FILE_ACCESS,Success,Desktop,Linux,Nagpur,Viewed lab schedule
+1167,2026-12-04 15:15:04,user40,198.51.100.49,LOGOUT,SUCCESS,Laptop,Windows,Indore,Session ended
+1168,2026-12-04 15:41:22,user07,198.51.100.16,LOGOUT,SUCCESS,Desktop,Linux,Nagpur,Session ended
+1169,2026-12-04 16:47:56,user06,203.0.113.15,LOGIN,SUCCESS,Mobile,iOS,Chennai,Session started
+1170,2026-12-04T17:43:08,user06,203.0.113.15,logout,SUCCESS,Mobile,iOS,Chennai,Session ended
+1171,2026-12-04 18:45:53,user03,203.0.113.12,LOGIN,SUCCESS,Laptop,macOS,Mumbai,Session started
+1172,2026-12-04 18:55:16,user03,203.0.113.12,PASSWORD_CHANGE,SUCCESS,Laptop,macOS,Mumbai,Password updated
+1173,2026-12-04 19:08:42,user39,198.51.100.48,LOGIN,SUCCESS,Mobile,iOS,Mumbai,Session started
+1174,2026-12-04 19:16:02,user39,198.51.100.48,FILE_ACCESS,SUCCESS,Mobile,iOS,Mumbai,Read inventory list
+1175,2026-12-04 19:29:31,user39,198.51.100.48,LOGOUT,SUCCESS,Mobile,iOS,Mumbai,Session ended
+1176,2026-12-04 20:08:50,user03,203.0.113.12,LOGOUT,SUCCESS,Laptop,macOS,Mumbai,Session ended
+1177,2026-12-05 08:32:07,user12,198.51.100.21,LOGIN,Failed,Mobile,Android,Chennai,Sign-in rejected
+1178,05/12/2026 08:32,user12,198.51.100.21,LOGIN,FAILED,,Android,Chennai,Sign-in rejected
+1179,2026-12-05 08:32:50,user12,198.51.100.21,LOGIN,FAILED,Mobile,Android,Chennai,Sign-in rejected
+1180,2026-12-05 08:33:00,user12,198.51.100.21,LOGIN,FAILED,Mobile,Android,Chennai,Sign-in rejected
+1181,2026-12-05 08:33:11,user12,198.51.100.21,ACCOUNT_LOCK,SUCCESS,Mobile,Android,Chennai,Account temporarily locked
+1182,2026-12-05 09:02:05,user18,198.51.100.27,LOGIN,SUCCESS,Desktop,Linux,Chennai,Session started
+1183,2026-12-05 09:26:28,user18,198.51.100.27,logout,SUCCESS,Desktop,Linux,Chennai,Session ended
+1184,2026-12-05 09:41:26,user10,192.0.2.19,LOGIN,FAILED,Desktop,Linux,Indore,Sign-in rejected
+1185,2026-12-05 09:41:47,user10,192.0.2.19,LOGIN,FAILED,Desktop,Linux,Indore,Sign-in rejected
+1186,2026-12-05 09:42:15,user10,192.0.2.19,LOGIN,SUCCESS,Desktop,Linux,Indore,Session started
+1187,2026-12-05 09:50:32,user10,192.0.2.19,PASSWORD_CHANGE,SUCCESS,Desktop,Linux,Indore,Password updated
+1188,2026-12-05 09:50:56,user10,192.0.2.19,FILE_ACCESS,Success,Desktop,Linux,Indore,Read inventory list
+1189,2026-12-05 10:02:27,user10,192.0.2.19,LOGOUT,SUCCESS,Desktop,Linux,Indore,Session ended
+1190,2026-12-05 10:51:31,user14,203.0.113.23,LOGIN,FAILED,Laptop,macOS,Pune,Sign-in rejected
+1191,2026-12-05 10:51:52,user14,203.0.113.23,LOGIN,SUCCESS,Laptop,macOS,Pune,Session started
+1192,2026-12-05 10:53:22,user14,203.0.113.23,FILE_ACCESS,SUCCESS,Laptop,macOS,Pune,Opened meeting notes
+1193,2026-12-05 12:21:40,user14,203.0.113.23,LOGOUT,SUCCESS,Laptop,macOS,Pune,Session ended
+1194,2026-12-05 12:53:12,user15,192.0.2.24,LOGIN,FAILED,Mobile,Android,Mumbai,Sign-in rejected
+1195,2026-12-05 12:53:23,user15,192.0.2.24,LOGIN,FAILED,Mobile,Android,Mumbai,Sign-in rejected
+1196,2026-12-05 12:53:45,user15,192.0.2.24,login,SUCCESS,Mobile,Android,Mumbai,Session started
+1197,2026-12-05 14:01:28,user13,198.51.100.22,LOGIN,FAILED,Mobile,Android,,Sign-in rejected
+1198,2026-12-05 14:01:44,user13,198.51.100.22,LOGIN,SUCCESS,Mobile,Android,Nagpur,Session started
+1199,2026-12-05 14:06:56,user13,198.51.100.22,FILE_ACCESS,Success,Mobile,Android,Nagpur,Viewed lab schedule
+1200,2026-12-05 14:14:26,user13,198.51.100.22,LOGOUT,SUCCESS,Mobile,Android,Nagpur,Session ended
+1201,2026-12-05 14:16:12,user15,192.0.2.24,LOGOUT,SUCCESS,Mobile,Android,Mumbai,Session ended
+1202,2026-12-05 14:45:34,user20,203.0.113.29,LOGIN,SUCCESS,Mobile,Android,Pune,Session started
+1203,2026-12-05 14:57:53,user20,203.0.113.29,FILE_ACCESS,SUCCESS,Mobile,Android,Pune,Viewed lab schedule
+1204,2026-12-05 15:06:36,user16,203.0.113.25,LOGIN,FAILED,Desktop,Linux,Indore,Sign-in rejected
+1205,2026-12-05 15:06:44,user16,203.0.113.25,LOGIN,SUCCESS,Desktop,Linux,Indore,Session started
+1206,2026-12-05 15:19:57,user16,203.0.113.25,FILE_ACCESS,SUCCESS,Desktop,Linux,Indore,Opened meeting notes
+1207,2026-12-05 16:08:11,user20,203.0.113.29,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1208,2026-12-05 16:34:23,user16,203.0.113.25,LOGOUT,SUCCESS,Desktop,Linux,Indore,Session ended
+1209,05/12/2026 16:59,user19,198.51.100.28,login,SUCCESS,Mobile,iOS,Nagpur,Session started
+1210,2026-12-05 17:01:30,user11,203.0.113.20,LOGIN,Failed,Mobile,iOS,Delhi,Sign-in rejected
+1211,2026-12-05 17:01:40,user11,203.0.113.20,LOGIN,SUCCESS,Mobile,iOS,Delhi,Session started
+1212,2026-12-05 17:05:25,user09,203.0.113.18,LOGIN,FAILED,Laptop,macOS,Mumbai,Sign-in rejected
+1213,2026-12-05 17:05:48,user09,203.0.113.18,LOGIN,SUCCESS,Laptop,macOS,Mumbai,Session started
+1214,2026-12-05 17:08:18,user19,198.51.100.28,FILE_ACCESS,SUCCESS,Mobile,iOS,Nagpur,Opened meeting notes
+1215,2026-12-05 17:09:52,user11,203.0.113.20,FILE_ACCESS,SUCCESS,Mobile,iOS,Delhi,Read inventory list
+1216,2026-12-05 17:37:01,user09,203.0.113.18,LOGOUT,SUCCESS,Laptop,macOS,,Session ended
+1217,2026-12-05 17:53:36,user19,198.51.100.28,LOGOUT,SUCCESS,Mobile,iOS,Nagpur,Session ended
+1218,2026-12-05 18:29:15,user11,203.0.113.20,LOGOUT,SUCCESS,Mobile,iOS,Delhi,Session ended
+1219,2026-12-05 18:58:11,user17,192.0.2.26,LOGIN,FAILED,Laptop,Windows,Delhi,Sign-in rejected
+1220,2026-12-05 18:58:46,user17,192.0.2.26,LOGIN,SUCCESS,Laptop,Windows,Delhi,Session started
+1221,2026-12-05 19:11:18,user17,192.0.2.26,PASSWORD_CHANGE,Success,Laptop,Windows,Delhi,Password updated
+1222,2026-12-05 19:11:41,user17,192.0.2.26,file_access,SUCCESS,Laptop,Windows,Delhi,Opened meeting notes
+1223,2026-12-05 20:31:55,user17,192.0.2.26,LOGOUT,SUCCESS,Laptop,Windows,Delhi,Session ended
+1224,2026-12-06 08:20:26,user30,203.0.113.39,LOGIN,FAILED,Mobile,Android,Chennai,Sign-in rejected
+1225,2026-12-06 08:20:39,user30,203.0.113.39,LOGIN,SUCCESS,Mobile,Android,Chennai,Session started
+1226,2026-12-06 08:31:04,user28,198.51.100.37,LOGIN,SUCCESS,Laptop,Windows,Indore,Session started
+1227,2026-12-06 08:32:26,user28,198.51.100.37,FILE_ACCESS,SUCCESS,Laptop,Windows,Indore,Opened meeting notes
+1228,2026-12-06 08:38:57,user26,203.0.113.35,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1229,2026-12-06 08:39:05,user26,203.0.113.35,LOGIN,SUCCESS,Mobile,Android,Pune,Session started
+1230,2026-12-06 08:44:08,user31,198.51.100.40,LOGIN,FAILED,Laptop,Windows,Nagpur,Sign-in rejected
+1231,2026-12-06 08:44:39,user31,198.51.100.40,LOGIN,SUCCESS,Laptop,Windows,Nagpur,Session started
+1232,2026-12-06 08:49:23,user21,198.51.100.30,LOGIN,Success,Mobile,Android,Mumbai,Session started
+1233,2026-12-06 08:54:16,user26,203.0.113.35,FILE_ACCESS,SUCCESS,Mobile,Android,Pune,Opened meeting notes
+1234,2026-12-06 08:59:00,user31,198.51.100.40,PASSWORD_CHANGE,SUCCESS,Laptop,Windows,Nagpur,Password updated
+1235,2026-12-06 08:59:27,user31,198.51.100.40,file_access,SUCCESS,Laptop,Windows,Nagpur,
+1236,2026-12-06 09:13:09,user30,203.0.113.39,LOGOUT,SUCCESS,Mobile,Android,Chennai,Session ended
+1237,2026-12-06 09:22:45,user31,198.51.100.40,LOGOUT,SUCCESS,Laptop,Windows,Nagpur,Session ended
+1238,2026-12-06 09:38:52,user21,198.51.100.30,LOGOUT,SUCCESS,Mobile,Android,Mumbai,Session ended
+1239,2026-12-06 09:39:44,user26,203.0.113.35,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1240,06/12/2026 09:58,user28,198.51.100.37,LOGOUT,SUCCESS,Laptop,Windows,Indore,Session ended
+1241,2026-12-06 10:58:10,user29,198.51.100.38,LOGIN,FAILED,Laptop,Windows,Delhi,Sign-in rejected
+1242,2026-12-06 10:58:23,user29,198.51.100.38,LOGIN,FAILED,Laptop,Windows,Delhi,Sign-in rejected
+1243,2026-12-06 10:58:50,user29,198.51.100.38,LOGIN,Failed,Laptop,Windows,Delhi,Sign-in rejected
+1244,2026-12-06 10:59:20,user29,198.51.100.38,LOGIN,FAILED,Laptop,Windows,Delhi,Sign-in rejected
+1245,2026-12-06 10:59:48,user29,198.51.100.38,ACCOUNT_LOCK,SUCCESS,Laptop,Windows,Delhi,Account temporarily locked
+1246,2026-12-06 11:15:46,user22,192.0.2.31,LOGIN,SUCCESS,Laptop,macOS,Indore,Session started
+1247,2026-12-06 11:23:14,user22,192.0.2.31,FILE_ACCESS,SUCCESS,Laptop,macOS,Indore,Read inventory list
+1248,2026-12-06T11:45:32,user22,192.0.2.31,logout,SUCCESS,Laptop,macOS,Indore,Session ended
+1249,2026-12-06 15:27:20,user25,192.0.2.34,LOGIN,SUCCESS,Laptop,Windows,Nagpur,Session started
+1250,2026-12-06 15:43:35,user25,192.0.2.34,FILE_ACCESS,SUCCESS,Laptop,Windows,Nagpur,Opened meeting notes
+1251,2026-12-06 15:48:51,user24,192.0.2.33,LOGIN,SUCCESS,Mobile,Android,Chennai,Session started
+1252,2026-12-06 16:07:24,user24,192.0.2.33,PASSWORD_CHANGE,SUCCESS,Mobile,Android,Chennai,Password updated
+1253,2026-12-06 16:12:48,user25,192.0.2.34,LOGOUT,SUCCESS,Laptop,Windows,Nagpur,Session ended
+1254,2026-12-06 17:21:50,user24,192.0.2.33,LOGOUT,Success,Mobile,Android,,Session ended
+1255,2026-12-06 17:54:22,user32,203.0.113.41,LOGIN,SUCCESS,Laptop,Windows,Pune,Session started
+1256,2026-12-06 17:55:51,user23,198.51.100.32,LOGIN,FAILED,Laptop,Windows,Delhi,Sign-in rejected
+1257,2026-12-06 17:56:09,user23,198.51.100.32,LOGIN,FAILED,Laptop,Windows,Delhi,Sign-in rejected
+1258,2026-12-06 17:56:25,user23,198.51.100.32,LOGIN,SUCCESS,Laptop,Windows,Delhi,Session started
+1259,2026-12-06 18:01:46,user32,203.0.113.41,FILE_ACCESS,SUCCESS,Laptop,Windows,Pune,Viewed lab schedule
+1260,2026-12-06 18:06:00,user23,198.51.100.32,FILE_ACCESS,SUCCESS,Laptop,Windows,Delhi,Opened meeting notes
+1261,2026-12-06 18:13:58,user32,203.0.113.41,logout,SUCCESS,Laptop,Windows,Pune,Session ended
+1261,2026-12-06 18:13:58,user32,203.0.113.41,logout,SUCCESS,Laptop,Windows,Pune,Session ended
+1262,2026-12-06 18:43:57,user27,203.0.113.36,LOGIN,SUCCESS,Mobile,Android,Mumbai,Session started
+1263,2026-12-06 19:28:35,user23,198.51.100.32,LOGOUT,SUCCESS,Laptop,Windows,Delhi,Session ended
+1264,2026-12-06 20:20:23,user27,203.0.113.36,LOGOUT,SUCCESS,Mobile,Android,Mumbai,Session ended
+1265,2026-12-07 08:37:44,user37,198.51.100.46,LOGIN,Success,Mobile,Android,Nagpur,Session started
+1266,2026-12-07 08:54:10,user37,198.51.100.46,FILE_ACCESS,SUCCESS,Mobile,Android,Nagpur,Read inventory list
+1267,2026-12-07 09:07:53,user38,203.0.113.47,LOGIN,SUCCESS,Laptop,Windows,Pune,Session started
+1268,2026-12-07 09:10:19,user35,192.0.2.44,LOGIN,FAILED,Mobile,Android,Delhi,Sign-in rejected
+1269,2026-12-07 09:10:27,user38,203.0.113.47,PASSWORD_CHANGE,SUCCESS,Laptop,Windows,Pune,Password updated
+1270,2026-12-07 09:10:28,user35,192.0.2.44,LOGIN,FAILED,Mobile,Android,Delhi,Sign-in rejected
+1271,07/12/2026 09:10,user38,203.0.113.47,FILE_ACCESS,SUCCESS,Laptop,Windows,Pune,Viewed lab schedule
+1272,2026-12-07 09:11:02,user35,192.0.2.44,LOGIN,SUCCESS,Mobile,Android,Delhi,Session started
+1273,2026-12-07 09:15:28,user35,192.0.2.44,FILE_ACCESS,SUCCESS,Mobile,,Delhi,Viewed lab schedule
+1274,2026-12-07 09:36:04,user02,203.0.113.11,login,SUCCESS,Desktop,Linux,Pune,Session started
+1275,2026-12-07 09:48:18,user38,203.0.113.47,LOGOUT,SUCCESS,Laptop,Windows,Pune,Session ended
+1276,2026-12-07 09:52:01,user35,192.0.2.44,LOGOUT,Success,Mobile,Android,Delhi,Session ended
+1277,2026-12-07 10:06:23,user37,198.51.100.46,LOGOUT,SUCCESS,Mobile,Android,Nagpur,Session ended
+1278,2026-12-07 10:18:32,user02,203.0.113.11,LOGOUT,SUCCESS,Desktop,Linux,Pune,Session ended
+1279,2026-12-07 11:06:28,user03,192.0.2.12,LOGIN,SUCCESS,Laptop,macOS,Mumbai,Session started
+1280,2026-12-07 11:19:58,user03,192.0.2.12,FILE_ACCESS,SUCCESS,Laptop,macOS,Mumbai,Viewed lab schedule
+1281,2026-12-07 11:44:17,user03,192.0.2.12,LOGOUT,SUCCESS,Laptop,macOS,Mumbai,Session ended
+1282,2026-12-07 12:51:40,user39,198.51.100.48,LOGIN,FAILED,Laptop,macOS,Mumbai,Sign-in rejected
+1283,2026-12-07 12:51:54,user39,198.51.100.48,LOGIN,SUCCESS,Laptop,macOS,Mumbai,Session started
+1284,2026-12-07 14:18:35,user33,198.51.100.42,LOGIN,FAILED,Laptop,Windows,Mumbai,Sign-in rejected
+1285,2026-12-07 14:18:43,user33,198.51.100.42,LOGIN,FAILED,Laptop,Windows,Mumbai,Sign-in rejected
+1286,2026-12-07 14:19:11,user33,198.51.100.42,LOGIN,SUCCESS,Laptop,Windows,Mumbai,Session started
+1287,2026-12-07T14:44:22,user39,198.51.100.48,logout,Success,Laptop,macOS,Mumbai,Session ended
+1288,2026-12-07 15:42:41,user33,198.51.100.42,LOGOUT,SUCCESS,Laptop,Windows,Mumbai,Session ended
+1289,2026-12-07 16:43:23,user01,203.0.113.10,LOGIN,SUCCESS,Mobile,iOS,Nagpur,Session started
+1290,2026-12-07 16:45:54,user01,203.0.113.10,FILE_ACCESS,SUCCESS,Mobile,iOS,Nagpur,Viewed lab schedule
+1291,2026-12-07 17:24:10,user36,203.0.113.45,LOGIN,FAILED,Mobile,Android,Chennai,Sign-in rejected
+1292,2026-12-07 17:24:34,user36,203.0.113.45,LOGIN,SUCCESS,,Android,Chennai,Session started
+1293,2026-12-07 17:30:54,user40,192.0.2.49,LOGIN,SUCCESS,Laptop,macOS,Indore,Session started
+1294,2026-12-07 17:31:16,user01,203.0.113.10,LOGOUT,SUCCESS,Mobile,iOS,Nagpur,Session ended
+1295,2026-12-07 17:32:18,user40,192.0.2.49,FILE_ACCESS,SUCCESS,Laptop,macOS,Indore,Opened meeting notes
+1296,2026-12-07 18:18:58,user36,203.0.113.45,LOGOUT,SUCCESS,Mobile,Android,Chennai,Session ended
+1297,2026-12-07 18:41:55,user04,198.51.100.13,LOGIN,FAILED,Desktop,Linux,Indore,Sign-in rejected
+1298,2026-12-07 18:42:27,user04,198.51.100.13,LOGIN,Success,Desktop,Linux,Indore,Session started
+1299,2026-12-07 18:43:42,user04,198.51.100.13,FILE_ACCESS,SUCCESS,Desktop,Linux,Indore,Opened meeting notes
+1300,2026-12-07 18:54:33,user40,192.0.2.49,logout,SUCCESS,Laptop,macOS,Indore,Session ended
+1301,2026-12-07 18:59:59,user34,192.0.2.43,LOGIN,SUCCESS,Mobile,Android,Indore,Session started
+1302,07/12/2026 19:19,user34,192.0.2.43,FILE_ACCESS,SUCCESS,Mobile,Android,Indore,Read inventory list
+1303,2026-12-07 20:02:51,user04,198.51.100.13,LOGOUT,SUCCESS,Desktop,Linux,Indore,Session ended
+1304,2026-12-07 20:50:50,user34,192.0.2.43,LOGOUT,SUCCESS,Mobile,Android,Indore,Session ended
+1305,2026-12-08 07:04:39,user09,198.51.100.18,LOGIN,SUCCESS,Mobile,Android,Mumbai,Session started
+1306,2026-12-08 07:15:00,user13,198.51.100.22,LOGIN,FAILED,Mobile,iOS,Nagpur,Sign-in rejected
+1307,2026-12-08 07:15:08,user13,198.51.100.22,LOGIN,FAILED,Mobile,iOS,Nagpur,Sign-in rejected
+1308,2026-12-08 07:15:19,user13,198.51.100.22,LOGIN,SUCCESS,Mobile,iOS,Nagpur,Session started
+1309,2026-12-08 07:23:59,user09,198.51.100.18,FILE_ACCESS,Success,Mobile,Android,Mumbai,Opened meeting notes
+1310,2026-12-08 07:30:28,user13,198.51.100.22,FILE_ACCESS,SUCCESS,Mobile,iOS,Nagpur,Read inventory list
+1311,2026-12-08 07:40:03,user13,198.51.100.22,LOGOUT,SUCCESS,Mobile,iOS,Nagpur,
+1312,2026-12-08 08:01:11,user15,198.51.100.24,LOGIN,FAILED,Laptop,Windows,Mumbai,Sign-in rejected
+1313,2026-12-08 08:01:46,user15,198.51.100.24,login,FAILED,Laptop,Windows,Mumbai,Sign-in rejected
+1314,2026-12-08 08:01:57,user15,198.51.100.24,LOGIN,SUCCESS,Laptop,Windows,Mumbai,Session started
+1315,2026-12-08 08:17:32,user15,198.51.100.24,FILE_ACCESS,SUCCESS,Laptop,Windows,Mumbai,Read inventory list
+1316,2026-12-08 09:03:25,user09,198.51.100.18,LOGOUT,SUCCESS,Mobile,Android,Mumbai,Session ended
+1317,2026-12-08 09:09:06,user08,192.0.2.17,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1318,2026-12-08 09:09:15,user08,192.0.2.17,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1319,2026-12-08 09:09:50,user08,192.0.2.17,LOGIN,SUCCESS,Mobile,Android,Pune,Session started
+1320,2026-12-08 09:29:06,user15,198.51.100.24,LOGOUT,Success,Laptop,Windows,Mumbai,Session ended
+1321,2026-12-08 10:01:17,user08,192.0.2.17,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1322,2026-12-08 10:59:00,user12,203.0.113.21,LOGIN,FAILED,Mobile,iOS,Chennai,Sign-in rejected
+1323,2026-12-08 10:59:27,user12,203.0.113.21,LOGIN,SUCCESS,Mobile,iOS,Chennai,Session started
+1324,2026-12-08 11:13:39,user12,203.0.113.21,PASSWORD_CHANGE,SUCCESS,Mobile,iOS,Chennai,Password updated
+1325,2026-12-08 11:14:02,user12,203.0.113.21,FILE_ACCESS,SUCCESS,Mobile,iOS,Chennai,Viewed lab schedule
+1326,2026-12-08T12:09:57,user05,198.51.100.14,login,SUCCESS,Mobile,iOS,Delhi,Session started
+1327,2026-12-08 12:16:07,user05,198.51.100.14,PASSWORD_CHANGE,SUCCESS,Mobile,iOS,Delhi,Password updated
+1328,2026-12-08 12:48:32,user12,203.0.113.21,LOGOUT,SUCCESS,Mobile,iOS,Chennai,Session ended
+1329,2026-12-08 12:48:39,user05,198.51.100.14,LOGOUT,SUCCESS,Mobile,iOS,Delhi,Session ended
+1330,2026-12-08 13:57:51,user14,192.0.2.23,LOGIN,SUCCESS,Mobile,Android,Pune,
+1331,2026-12-08 15:07:23,user14,192.0.2.23,LOGOUT,Success,Mobile,Android,Pune,Session ended
+1332,2026-12-08 15:13:41,user06,203.0.113.15,LOGIN,FAILED,Laptop,macOS,Chennai,Sign-in rejected
+1333,08/12/2026 15:14,user06,203.0.113.15,LOGIN,FAILED,Laptop,macOS,Chennai,Sign-in rejected
+1334,2026-12-08 15:14:25,user06,203.0.113.15,LOGIN,FAILED,Laptop,macOS,Chennai,Sign-in rejected
+1335,2026-12-08 15:14:44,user06,203.0.113.15,LOGIN,FAILED,Laptop,macOS,Chennai,Sign-in rejected
+1336,2026-12-08 15:15:01,user06,203.0.113.15,ACCOUNT_LOCK,SUCCESS,Laptop,macOS,Chennai,Account temporarily locked
+1337,2026-12-08 16:41:37,user16,198.51.100.25,LOGIN,FAILED,Mobile,Android,Indore,Sign-in rejected
+1338,2026-12-08 16:41:49,user16,198.51.100.25,LOGIN,FAILED,Mobile,Android,Indore,Sign-in rejected
+1339,2026-12-08 16:42:08,user16,198.51.100.25,login,SUCCESS,Mobile,Android,Indore,Session started
+1340,2026-12-08 17:00:31,user16,198.51.100.25,FILE_ACCESS,SUCCESS,Mobile,Android,Indore,Opened meeting notes
+1341,2026-12-08 17:00:49,user07,203.0.113.16,LOGIN,SUCCESS,Laptop,Windows,Nagpur,Session started
+1342,2026-12-08 17:07:05,user11,198.51.100.20,LOGIN,Success,Desktop,Linux,Delhi,Session started
+1343,2026-12-08 17:10:08,user07,203.0.113.16,FILE_ACCESS,SUCCESS,Laptop,Windows,Nagpur,Read inventory list
+1344,2026-12-08 17:16:17,user10,192.0.2.19,LOGIN,SUCCESS,Mobile,Android,Indore,Session started
+1345,2026-12-08 17:19:51,user10,192.0.2.19,FILE_ACCESS,SUCCESS,Mobile,Android,Indore,Viewed lab schedule
+1346,2026-12-08 17:22:29,user07,203.0.113.16,LOGOUT,SUCCESS,Laptop,Windows,Nagpur,Session ended
+1347,2026-12-08 17:56:52,user16,198.51.100.25,LOGOUT,SUCCESS,Mobile,Android,Indore,Session ended
+1348,2026-12-08 18:46:14,user11,198.51.100.20,LOGOUT,SUCCESS,Desktop,Linux,Delhi,Session ended
+1349,2026-12-08 18:53:09,user10,192.0.2.19,LOGOUT,SUCCESS,,Android,Indore,Session ended
+1350,2026-12-09 07:48:01,user20,198.51.100.29,LOGIN,FAILED,Mobile,iOS,Pune,Sign-in rejected
+1351,2026-12-09 07:48:20,user20,198.51.100.29,LOGIN,FAILED,Mobile,iOS,Pune,Sign-in rejected
+1352,2026-12-09 07:48:34,user20,198.51.100.29,login,SUCCESS,Mobile,iOS,Pune,Session started
+1353,2026-12-09 08:16:38,user28,198.51.100.37,LOGIN,Failed,Laptop,macOS,Indore,Sign-in rejected
+1354,2026-12-09 08:17:02,user28,198.51.100.37,LOGIN,FAILED,Laptop,macOS,Indore,Sign-in rejected
+1355,2026-12-09 08:17:34,user28,198.51.100.37,LOGIN,SUCCESS,Laptop,macOS,Indore,Session started
+1356,2026-12-09 08:21:42,user28,198.51.100.37,FILE_ACCESS,SUCCESS,Laptop,macOS,Indore,Viewed lab schedule
+1357,2026-12-09 08:24:17,user24,198.51.100.33,LOGIN,SUCCESS,Laptop,Windows,Chennai,Session started
+1358,2026-12-09 08:31:30,user24,198.51.100.33,FILE_ACCESS,SUCCESS,Laptop,Windows,Chennai,Viewed lab schedule
+1358,2026-12-09 08:31:30,user24,198.51.100.33,FILE_ACCESS,SUCCESS,Laptop,Windows,Chennai,Viewed lab schedule
+1359,2026-12-09 08:47:12,user28,198.51.100.37,LOGOUT,SUCCESS,Laptop,macOS,Indore,Session ended
+1360,2026-12-09 09:14:52,user20,198.51.100.29,LOGOUT,SUCCESS,Mobile,iOS,Pune,Session ended
+1361,2026-12-09 09:28:21,user17,203.0.113.26,LOGIN,SUCCESS,Laptop,macOS,Delhi,Session started
+1362,2026-12-09 09:35:39,user24,198.51.100.33,LOGOUT,SUCCESS,Laptop,Windows,Chennai,Session ended
+1363,2026-12-09 10:26:27,user22,192.0.2.31,LOGIN,SUCCESS,Laptop,Windows,Indore,Session started
+1364,09/12/2026 10:30,user22,192.0.2.31,FILE_ACCESS,Success,Laptop,Windows,Indore,Opened meeting notes
+1365,2026-12-09T10:36:09,user22,192.0.2.31,logout,SUCCESS,Laptop,Windows,Indore,Session ended
+1366,2026-12-09 11:01:33,user17,203.0.113.26,LOGOUT,SUCCESS,Laptop,macOS,Delhi,Session ended
+1367,2026-12-09 15:20:20,user26,203.0.113.35,LOGIN,FAILED,Desktop,Linux,Pune,Sign-in rejected
+1368,2026-12-09 15:20:46,user26,203.0.113.35,LOGIN,FAILED,,Linux,Pune,Sign-in rejected
+1369,2026-12-09 15:21:13,user26,203.0.113.35,LOGIN,SUCCESS,Desktop,Linux,Pune,Session started
+1370,2026-12-09 15:35:46,user26,203.0.113.35,PASSWORD_CHANGE,SUCCESS,Desktop,Linux,Pune,Password updated
+1371,2026-12-09 15:46:58,user26,203.0.113.35,LOGOUT,SUCCESS,Desktop,Linux,Pune,Session ended
+1372,2026-12-09 15:59:58,user19,198.51.100.28,LOGIN,SUCCESS,Desktop,Linux,Nagpur,Session started
+1373,2026-12-09 16:12:24,user19,198.51.100.28,PASSWORD_CHANGE,SUCCESS,Desktop,Linux,Nagpur,Password updated
+1374,2026-12-09 16:12:34,user19,198.51.100.28,FILE_ACCESS,SUCCESS,Desktop,Linux,Nagpur,Read inventory list
+1375,2026-12-09 16:17:17,user27,198.51.100.36,LOGIN,Success,Mobile,iOS,Mumbai,Session started
+1376,2026-12-09 16:29:49,user27,198.51.100.36,FILE_ACCESS,SUCCESS,Mobile,iOS,Mumbai,Opened meeting notes
+1377,2026-12-09 16:52:51,user25,198.51.100.34,LOGIN,SUCCESS,Mobile,iOS,Nagpur,Session started
+1378,2026-12-09 16:58:06,user27,198.51.100.36,logout,SUCCESS,Mobile,iOS,Mumbai,Session ended
+1379,2026-12-09 16:58:24,user25,198.51.100.34,FILE_ACCESS,SUCCESS,Mobile,iOS,Nagpur,Read inventory list
+1380,2026-12-09 17:08:34,user23,192.0.2.32,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1381,2026-12-09 17:08:45,user23,192.0.2.32,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1382,2026-12-09 17:09:04,user23,192.0.2.32,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1383,2026-12-09 17:09:20,user23,192.0.2.32,LOGIN,FAILED,Mobile,iOS,Delhi,Sign-in rejected
+1384,2026-12-09 17:09:39,user23,192.0.2.32,ACCOUNT_LOCK,SUCCESS,Mobile,iOS,Delhi,Account temporarily locked
+1385,2026-12-09 17:15:03,user18,198.51.100.27,LOGIN,FAILED,Mobile,Android,Chennai,Sign-in rejected
+1386,2026-12-09 17:15:24,user18,198.51.100.27,LOGIN,Failed,Mobile,Android,Chennai,Sign-in rejected
+1387,2026-12-09 17:15:34,user18,198.51.100.27,LOGIN,SUCCESS,,Android,Chennai,Session started
+1388,2026-12-09 17:18:56,user18,198.51.100.27,FILE_ACCESS,SUCCESS,Mobile,Android,Chennai,Opened meeting notes
+1389,2026-12-09 17:27:20,user18,198.51.100.27,LOGOUT,SUCCESS,Mobile,Android,Chennai,Session ended
+1390,2026-12-09 17:52:01,user19,198.51.100.28,LOGOUT,SUCCESS,Desktop,Linux,Nagpur,Session ended
+1391,2026-12-09 18:22:54,user25,198.51.100.34,logout,SUCCESS,Mobile,iOS,Nagpur,Session ended
+1392,2026-12-09 18:42:05,user21,198.51.100.30,LOGIN,SUCCESS,Desktop,Linux,Mumbai,Session started
+1393,2026-12-09 19:00:38,user21,198.51.100.30,FILE_ACCESS,SUCCESS,Desktop,Linux,Mumbai,Opened meeting notes
+1394,2026-12-09 20:09:04,user21,198.51.100.30,LOGOUT,SUCCESS,Desktop,Linux,Mumbai,Session ended
+1395,10/12/2026 07:01,user37,203.0.113.46,LOGIN,SUCCESS,Laptop,macOS,Nagpur,Session started
+1396,2026-12-10 07:04:35,user37,203.0.113.46,FILE_ACCESS,SUCCESS,Laptop,macOS,Nagpur,Opened meeting notes
+1397,2026-12-10 07:31:51,user37,203.0.113.46,LOGOUT,Success,Laptop,macOS,Nagpur,Session ended
+1398,2026-12-10 10:24:34,user38,203.0.113.47,LOGIN,SUCCESS,Desktop,Linux,Pune,Session started
+1399,2026-12-10 10:26:16,user31,198.51.100.40,LOGIN,FAILED,Mobile,Android,Nagpur,Sign-in rejected
+1400,2026-12-10 10:26:28,user31,198.51.100.40,LOGIN,FAILED,Mobile,Android,Nagpur,Sign-in rejected
+1401,2026-12-10 10:26:39,user31,198.51.100.40,LOGIN,SUCCESS,Mobile,Android,Nagpur,Session started
+1402,2026-12-10 10:32:53,user31,198.51.100.40,FILE_ACCESS,SUCCESS,Mobile,Android,Nagpur,Opened meeting notes
+1403,2026-12-10 10:51:04,user31,198.51.100.40,LOGOUT,SUCCESS,Mobile,Android,Nagpur,Session ended
+1404,2026-12-10T10:52:42,user38,203.0.113.47,logout,SUCCESS,Desktop,Linux,Pune,Session ended
+1405,2026-12-10 12:07:30,user32,192.0.2.41,LOGIN,SUCCESS,Laptop,Windows,Pune,Session started
+1406,2026-12-10 13:04:43,user29,198.51.100.38,LOGIN,SUCCESS,Laptop,macOS,Delhi,
+1407,2026-12-10 13:21:40,user32,192.0.2.41,LOGOUT,SUCCESS,Laptop,Windows,Pune,Session ended
+1408,2026-12-10 13:34:38,user35,198.51.100.44,LOGIN,Failed,Laptop,Windows,Delhi,Sign-in rejected
+1409,2026-12-10 13:34:52,user35,198.51.100.44,LOGIN,SUCCESS,Laptop,Windows,Delhi,Session started
+1410,2026-12-10 13:36:48,user30,198.51.100.39,LOGIN,FAILED,Laptop,Windows,Chennai,Sign-in rejected
+1411,2026-12-10 13:37:08,user30,198.51.100.39,LOGIN,FAILED,Laptop,Windows,Chennai,Sign-in rejected
+1412,2026-12-10 13:37:22,user30,198.51.100.39,LOGIN,SUCCESS,Laptop,Windows,Chennai,Session started
+1413,2026-12-10 13:41:45,user30,198.51.100.39,FILE_ACCESS,SUCCESS,Laptop,Windows,Chennai,Read inventory list
+1414,2026-12-10 14:08:17,user35,198.51.100.44,LOGOUT,SUCCESS,Laptop,Windows,Delhi,Session ended
+1415,2026-12-10 14:08:53,user30,198.51.100.39,LOGOUT,SUCCESS,Laptop,Windows,Chennai,Session ended
+1416,2026-12-10 14:09:51,user34,203.0.113.43,LOGIN,SUCCESS,Desktop,Linux,Indore,Session started
+1417,2026-12-10 14:19:14,user34,203.0.113.43,file_access,SUCCESS,Desktop,Linux,Indore,Opened meeting notes
+1418,2026-12-10 15:03:00,user29,198.51.100.38,LOGOUT,SUCCESS,Laptop,macOS,Delhi,Session ended
+1419,2026-12-10 15:16:45,user34,203.0.113.43,LOGOUT,Success,Desktop,Linux,Indore,Session ended
+1420,2026-12-10 15:43:09,user33,192.0.2.42,LOGIN,FAILED,Laptop,Windows,Mumbai,Sign-in rejected
+1421,2026-12-10 15:43:29,user33,192.0.2.42,LOGIN,FAILED,Laptop,Windows,Mumbai,Sign-in rejected
+1422,2026-12-10 15:43:42,user33,192.0.2.42,LOGIN,SUCCESS,Laptop,Windows,Mumbai,Session started
+1423,2026-12-10 16:00:58,user33,192.0.2.42,PASSWORD_CHANGE,SUCCESS,Laptop,Windows,Mumbai,Password updated
+1424,2026-12-10 16:01:23,user33,192.0.2.42,FILE_ACCESS,SUCCESS,Laptop,Windows,Mumbai,Opened meeting notes
+1425,2026-12-10 17:05:15,user39,203.0.113.48,LOGIN,SUCCESS,Mobile,Android,Mumbai,
+1426,10/12/2026 17:16,user33,192.0.2.42,LOGOUT,SUCCESS,Laptop,Windows,Mumbai,Session ended
+1427,2026-12-10 17:21:24,user39,203.0.113.48,FILE_ACCESS,SUCCESS,Mobile,Android,Mumbai,Read inventory list
+1428,2026-12-10 17:45:55,user39,203.0.113.48,LOGOUT,SUCCESS,Mobile,Android,Mumbai,Session ended
+1429,2026-12-10 17:52:32,user36,198.51.100.45,LOGIN,SUCCESS,Desktop,Linux,Chennai,Session started
+1430,2026-12-10 17:56:45,user36,198.51.100.45,file_access,Success,Desktop,Linux,Chennai,Viewed lab schedule
+1431,2026-12-10 17:59:57,user40,198.51.100.49,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1432,2026-12-10 18:00:10,user40,198.51.100.49,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1433,2026-12-10 18:00:38,user40,198.51.100.49,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1434,2026-12-10 18:01:08,user40,198.51.100.49,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1435,2026-12-10 18:01:29,user40,198.51.100.49,ACCOUNT_LOCK,SUCCESS,Mobile,iOS,Indore,Account temporarily locked
+1436,2026-12-10 18:47:11,user36,198.51.100.45,LOGOUT,SUCCESS,Desktop,Linux,Chennai,Session ended
+1437,2026-12-11 07:33:15,user01,198.51.100.10,LOGIN,FAILED,Mobile,iOS,Nagpur,Sign-in rejected
+1438,2026-12-11 07:33:26,user01,198.51.100.10,LOGIN,FAILED,Mobile,iOS,Nagpur,Sign-in rejected
+1439,2026-12-11 07:33:56,user01,198.51.100.10,LOGIN,SUCCESS,Mobile,iOS,Nagpur,Session started
+1440,2026-12-11 09:10:08,user02,198.51.100.11,LOGIN,SUCCESS,Desktop,Linux,Pune,Session started
+1441,2026-12-11 09:12:11,user03,203.0.113.12,LOGIN,Success,Laptop,Windows,Mumbai,Session started
+1442,2026-12-11 09:15:26,user01,198.51.100.10,LOGOUT,SUCCESS,Mobile,iOS,Nagpur,Session ended
+1443,2026-12-11T09:18:36,user03,203.0.113.12,file_access,SUCCESS,Laptop,Windows,Mumbai,Viewed lab schedule
+1444,2026-12-11 09:29:35,user02,198.51.100.11,FILE_ACCESS,SUCCESS,Desktop,,Pune,Viewed lab schedule
+1445,2026-12-11 09:36:09,user07,198.51.100.16,LOGIN,SUCCESS,Desktop,Linux,Nagpur,Session started
+1446,2026-12-11 09:37:30,user07,198.51.100.16,PASSWORD_CHANGE,SUCCESS,Desktop,Linux,Nagpur,Password updated
+1447,2026-12-11 09:45:51,user07,198.51.100.16,LOGOUT,SUCCESS,Desktop,Linux,Nagpur,Session ended
+1448,2026-12-11 10:26:41,user05,192.0.2.14,LOGIN,FAILED,Mobile,Android,Delhi,Sign-in rejected
+1449,2026-12-11 10:27:11,user05,192.0.2.14,LOGIN,SUCCESS,Mobile,Android,Delhi,Session started
+1450,2026-12-11 10:45:21,user05,192.0.2.14,FILE_ACCESS,SUCCESS,Mobile,Android,Delhi,Opened meeting notes
+1451,2026-12-11 10:49:05,user02,198.51.100.11,LOGOUT,SUCCESS,Desktop,Linux,Pune,Session ended
+1452,2026-12-11 10:51:54,user03,203.0.113.12,LOGOUT,Success,Laptop,Windows,Mumbai,Session ended
+1453,2026-12-11 11:06:39,user05,192.0.2.14,LOGOUT,SUCCESS,Mobile,Android,Delhi,Session ended
+1454,2026-12-11 13:34:51,user08,203.0.113.17,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1455,2026-12-11 13:35:14,user08,203.0.113.17,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1455,2026-12-11 13:35:14,user08,203.0.113.17,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1456,2026-12-11 13:35:42,user08,203.0.113.17,login,SUCCESS,Mobile,Android,Pune,Session started
+1457,11/12/2026 13:49,user08,203.0.113.17,FILE_ACCESS,SUCCESS,Mobile,Android,Pune,Opened meeting notes
+1458,2026-12-11 14:06:28,user08,203.0.113.17,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1459,2026-12-11 14:22:59,user12,192.0.2.21,LOGIN,SUCCESS,Desktop,Linux,Chennai,Session started
+1460,2026-12-11 14:30:18,user12,192.0.2.21,FILE_ACCESS,SUCCESS,Desktop,Linux,Chennai,Read inventory list
+1461,2026-12-11 14:56:40,user09,203.0.113.18,LOGIN,FAILED,Mobile,iOS,Mumbai,Sign-in rejected
+1462,2026-12-11 14:57:00,user09,203.0.113.18,LOGIN,FAILED,Mobile,iOS,Mumbai,Sign-in rejected
+1463,2026-12-11 14:57:35,user09,203.0.113.18,LOGIN,Success,,iOS,Mumbai,Session started
+1464,2026-12-11 15:00:53,user09,203.0.113.18,FILE_ACCESS,SUCCESS,Mobile,iOS,Mumbai,Read inventory list
+1465,2026-12-11 15:03:44,user10,192.0.2.19,LOGIN,SUCCESS,Laptop,Windows,Indore,Session started
+1466,2026-12-11 15:10:45,user06,192.0.2.15,LOGIN,FAILED,Mobile,Android,Chennai,Sign-in rejected
+1467,2026-12-11 15:11:08,user06,192.0.2.15,LOGIN,SUCCESS,Mobile,Android,Chennai,Session started
+1468,2026-12-11 15:25:16,user06,192.0.2.15,FILE_ACCESS,SUCCESS,Mobile,Android,Chennai,Opened meeting notes
+1469,2026-12-11 15:33:26,user12,192.0.2.21,logout,SUCCESS,Desktop,Linux,Chennai,Session ended
+1470,2026-12-11 15:37:32,user11,198.51.100.20,LOGIN,SUCCESS,Mobile,Android,Delhi,Session started
+1471,2026-12-11 15:43:52,user11,198.51.100.20,FILE_ACCESS,SUCCESS,Mobile,Android,Delhi,Read inventory list
+1472,2026-12-11 16:00:33,user06,192.0.2.15,LOGOUT,SUCCESS,Mobile,Android,Chennai,Session ended
+1473,2026-12-11 16:01:25,user09,203.0.113.18,LOGOUT,SUCCESS,Mobile,iOS,Mumbai,Session ended
+1474,2026-12-11 16:27:56,user10,192.0.2.19,LOGOUT,Success,Laptop,Windows,Indore,Session ended
+1475,2026-12-11 16:42:24,user11,198.51.100.20,LOGOUT,SUCCESS,Mobile,Android,Delhi,Session ended
+1476,2026-12-11 18:24:20,user04,198.51.100.13,LOGIN,SUCCESS,Mobile,Android,Indore,Session started
+1477,2026-12-11 19:15:31,user04,198.51.100.13,LOGOUT,SUCCESS,Mobile,Android,Indore,Session ended
+1478,2026-12-12 08:26:18,user19,198.51.100.28,LOGIN,FAILED,Mobile,Android,Nagpur,Sign-in rejected
+1479,2026-12-12 08:26:49,user19,198.51.100.28,LOGIN,SUCCESS,Mobile,Android,Nagpur,Session started
+1480,2026-12-12 08:53:11,user19,198.51.100.28,LOGOUT,SUCCESS,Mobile,Android,Nagpur,Session ended
+1481,2026-12-12 10:34:05,user24,198.51.100.33,LOGIN,SUCCESS,Mobile,Android,Chennai,Session started
+1482,2026-12-12T10:43:32,user20,198.51.100.29,login,SUCCESS,Mobile,iOS,Pune,
+1483,2026-12-12 10:43:32,user24,198.51.100.33,FILE_ACCESS,SUCCESS,Mobile,Android,Chennai,Read inventory list
+1484,2026-12-12 10:56:40,user20,198.51.100.29,FILE_ACCESS,SUCCESS,Mobile,iOS,Pune,Opened meeting notes
+1485,2026-12-12 11:25:39,user21,203.0.113.30,LOGIN,Failed,Desktop,Linux,Mumbai,Sign-in rejected
+1486,2026-12-12 11:25:54,user21,203.0.113.30,LOGIN,FAILED,Desktop,Linux,Mumbai,Sign-in rejected
+1487,2026-12-12 11:26:04,user21,203.0.113.30,LOGIN,SUCCESS,Desktop,Linux,Mumbai,Session started
+1488,12/12/2026 11:29,user21,203.0.113.30,PASSWORD_CHANGE,SUCCESS,Desktop,Linux,Mumbai,Password updated
+1489,2026-12-12 11:30:05,user21,203.0.113.30,FILE_ACCESS,SUCCESS,Desktop,Linux,Mumbai,Opened meeting notes
+1490,2026-12-12 11:31:15,user20,198.51.100.29,LOGOUT,SUCCESS,Mobile,iOS,Pune,Session ended
+1491,2026-12-12 11:57:46,user24,198.51.100.33,LOGOUT,SUCCESS,Mobile,Android,Chennai,Session ended
+1492,2026-12-12 12:21:16,user15,198.51.100.24,LOGIN,FAILED,Mobile,Android,Mumbai,Sign-in rejected
+1493,2026-12-12 12:21:30,user15,198.51.100.24,LOGIN,FAILED,Mobile,Android,Mumbai,Sign-in rejected
+1494,2026-12-12 12:21:38,user15,198.51.100.24,LOGIN,SUCCESS,Mobile,Android,Mumbai,Session started
+1495,2026-12-12 12:31:44,user23,203.0.113.32,login,SUCCESS,Laptop,Windows,Delhi,Session started
+1496,2026-12-12 12:34:15,user23,203.0.113.32,FILE_ACCESS,Success,Laptop,Windows,Delhi,Opened meeting notes
+1497,2026-12-12 12:35:57,user18,198.51.100.27,LOGIN,SUCCESS,Laptop,Windows,Chennai,Session started
+1498,2026-12-12 12:37:20,user18,198.51.100.27,FILE_ACCESS,SUCCESS,Laptop,Windows,Chennai,Viewed lab schedule
+1499,2026-12-12 12:38:00,user15,198.51.100.24,FILE_ACCESS,SUCCESS,Mobile,Android,Mumbai,Read inventory list
+1500,2026-12-12 13:05:53,user18,198.51.100.27,LOGOUT,SUCCESS,Laptop,Windows,Chennai,Session ended
+1501,2026-12-12 13:11:24,user21,203.0.113.30,LOGOUT,SUCCESS,Desktop,Linux,,Session ended
+1502,2026-12-12 13:33:26,user15,198.51.100.24,LOGOUT,SUCCESS,Mobile,Android,Mumbai,Session ended
+1503,2026-12-12 14:10:33,user23,203.0.113.32,LOGOUT,SUCCESS,Laptop,Windows,Delhi,Session ended
+1504,2026-12-12 15:08:36,user22,203.0.113.31,LOGIN,FAILED,Mobile,Android,Indore,Sign-in rejected
+1505,2026-12-12 15:09:06,user22,203.0.113.31,LOGIN,FAILED,Mobile,Android,Indore,Sign-in rejected
+1506,2026-12-12 15:09:14,user22,203.0.113.31,LOGIN,SUCCESS,Mobile,Android,Indore,Session started
+1507,2026-12-12 15:23:09,user16,192.0.2.25,LOGIN,Success,Mobile,Android,Indore,Session started
+1508,2026-12-12 16:12:18,user16,192.0.2.25,logout,SUCCESS,Mobile,Android,Indore,Session ended
+1509,2026-12-12 17:01:38,user22,203.0.113.31,LOGOUT,SUCCESS,Mobile,Android,Indore,Session ended
+1510,2026-12-12 18:13:53,user14,198.51.100.23,LOGIN,SUCCESS,Mobile,Android,Pune,Session started
+1511,2026-12-12 18:19:22,user14,198.51.100.23,PASSWORD_CHANGE,SUCCESS,Mobile,Android,Pune,Password updated
+1512,2026-12-12 18:19:51,user14,198.51.100.23,FILE_ACCESS,SUCCESS,Mobile,Android,Pune,Opened meeting notes
+1513,2026-12-12 18:29:02,user13,192.0.2.22,LOGIN,SUCCESS,Mobile,Android,Nagpur,Session started
+1514,2026-12-12 18:40:22,user14,198.51.100.23,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1515,2026-12-12 19:01:05,user17,203.0.113.26,LOGIN,FAILED,Laptop,macOS,Delhi,Sign-in rejected
+1516,2026-12-12 19:01:27,user17,203.0.113.26,LOGIN,FAILED,Laptop,macOS,Delhi,Sign-in rejected
+1517,2026-12-12 19:01:35,user17,203.0.113.26,LOGIN,FAILED,Laptop,macOS,Delhi,Sign-in rejected
+1518,2026-12-12 19:01:47,user17,203.0.113.26,LOGIN,Failed,Laptop,macOS,Delhi,Sign-in rejected
+1519,12/12/2026 19:02,user17,203.0.113.26,ACCOUNT_LOCK,SUCCESS,Laptop,macOS,Delhi,Account temporarily locked
+1520,2026-12-12 19:56:25,user13,192.0.2.22,LOGOUT,SUCCESS,Mobile,Android,Nagpur,
+1521,2026-12-13T08:25:32,user30,198.51.100.39,login,FAILED,Laptop,macOS,Chennai,Sign-in rejected
+1522,2026-12-13 08:25:41,user30,198.51.100.39,LOGIN,FAILED,Laptop,macOS,Chennai,Sign-in rejected
+1523,2026-12-13 08:25:51,user30,198.51.100.39,LOGIN,SUCCESS,Laptop,macOS,Chennai,Session started
+1524,2026-12-13 08:35:05,user30,198.51.100.39,FILE_ACCESS,SUCCESS,Laptop,macOS,Chennai,Read inventory list
+1525,2026-12-13 08:43:39,user30,198.51.100.39,LOGOUT,SUCCESS,Laptop,macOS,Chennai,Session ended
+1526,2026-12-13 08:56:59,user35,203.0.113.44,LOGIN,FAILED,Laptop,Windows,Delhi,Sign-in rejected
+1527,2026-12-13 08:57:30,user35,203.0.113.44,LOGIN,FAILED,Laptop,Windows,Delhi,Sign-in rejected
+1528,2026-12-13 08:57:42,user35,203.0.113.44,LOGIN,SUCCESS,Laptop,Windows,Delhi,Session started
+1529,2026-12-13 08:58:11,user25,203.0.113.34,LOGIN,Success,Mobile,Android,Nagpur,Session started
+1530,2026-12-13 09:10:52,user35,203.0.113.44,PASSWORD_CHANGE,SUCCESS,Laptop,Windows,Delhi,Password updated
+1531,2026-12-13 09:11:22,user35,203.0.113.44,FILE_ACCESS,SUCCESS,Laptop,Windows,Delhi,Read inventory list
+1532,2026-12-13 09:34:56,user35,203.0.113.44,LOGOUT,SUCCESS,Laptop,Windows,Delhi,Session ended
+1533,2026-12-13 10:11:28,user25,203.0.113.34,LOGOUT,SUCCESS,Mobile,Android,Nagpur,Session ended
+1534,2026-12-13 11:22:43,user28,203.0.113.37,login,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1535,2026-12-13 11:22:52,user28,203.0.113.37,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1536,2026-12-13 11:23:21,user28,203.0.113.37,LOGIN,SUCCESS,Mobile,iOS,Indore,Session started
+1537,2026-12-13 11:42:42,user28,203.0.113.37,PASSWORD_CHANGE,SUCCESS,Mobile,iOS,Indore,Password updated
+1538,2026-12-13 12:55:17,user28,203.0.113.37,LOGOUT,SUCCESS,Mobile,iOS,Indore,Session ended
+1539,2026-12-13 13:47:24,user32,203.0.113.41,LOGIN,SUCCESS,Mobile,Android,Pune,
+1540,2026-12-13 13:48:36,user32,203.0.113.41,FILE_ACCESS,Success,Mobile,Android,Pune,Read inventory list
+1541,2026-12-13 14:06:08,user34,198.51.100.43,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1542,2026-12-13 14:06:16,user34,198.51.100.43,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1543,2026-12-13 14:06:26,user34,198.51.100.43,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1544,2026-12-13 14:06:59,user34,198.51.100.43,LOGIN,FAILED,Mobile,iOS,Indore,Sign-in rejected
+1545,2026-12-13 14:07:15,user34,198.51.100.43,ACCOUNT_LOCK,SUCCESS,Mobile,iOS,Indore,Account temporarily locked
+1546,2026-12-13 14:24:11,user36,192.0.2.45,LOGIN,FAILED,Laptop,macOS,Chennai,Sign-in rejected
+1547,2026-12-13 14:24:19,user36,192.0.2.45,login,SUCCESS,Laptop,macOS,Chennai,Session started
+1548,2026-12-13 14:38:47,user36,192.0.2.45,FILE_ACCESS,SUCCESS,Laptop,macOS,Chennai,Opened meeting notes
+1549,2026-12-13 14:52:04,user32,203.0.113.41,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1550,13/12/2026 15:09,user26,192.0.2.35,LOGIN,FAILED,Desktop,Linux,Pune,Sign-in rejected
+1551,2026-12-13 15:10:02,user26,192.0.2.35,LOGIN,Success,Desktop,Linux,Pune,Session started
+1552,2026-12-13 15:16:23,user26,192.0.2.35,FILE_ACCESS,SUCCESS,Desktop,Linux,Pune,Read inventory list
+1552,2026-12-13 15:16:23,user26,192.0.2.35,FILE_ACCESS,SUCCESS,Desktop,Linux,Pune,Read inventory list
+1553,2026-12-13 15:24:32,user26,192.0.2.35,LOGOUT,SUCCESS,Desktop,Linux,Pune,Session ended
+1554,2026-12-13 16:01:09,user36,192.0.2.45,LOGOUT,SUCCESS,Laptop,macOS,Chennai,Session ended
+1555,2026-12-13 16:58:22,user27,198.51.100.36,LOGIN,SUCCESS,Mobile,iOS,Mumbai,Session started
+1556,2026-12-13 17:05:35,user27,198.51.100.36,FILE_ACCESS,SUCCESS,Mobile,iOS,Mumbai,Viewed lab schedule
+1557,2026-12-13 17:41:07,user27,198.51.100.36,LOGOUT,SUCCESS,Mobile,iOS,Mumbai,Session ended
+1558,2026-12-13 18:12:56,user33,192.0.2.42,LOGIN,SUCCESS,Desktop,,Mumbai,Session started
+1559,2026-12-13 18:31:07,user33,192.0.2.42,FILE_ACCESS,SUCCESS,Desktop,Linux,Mumbai,Viewed lab schedule
+1560,2026-12-13T19:00:05,user31,203.0.113.40,login,FAILED,Laptop,macOS,Nagpur,Sign-in rejected
+1561,2026-12-13 19:00:13,user31,203.0.113.40,LOGIN,FAILED,Laptop,macOS,Nagpur,Sign-in rejected
+1562,2026-12-13 19:00:33,user31,203.0.113.40,LOGIN,Success,Laptop,macOS,Nagpur,Session started
+1563,2026-12-13 19:03:23,user29,192.0.2.38,LOGIN,SUCCESS,Laptop,macOS,Delhi,Session started
+1564,2026-12-13 19:18:46,user29,192.0.2.38,FILE_ACCESS,SUCCESS,Laptop,macOS,Delhi,Opened meeting notes
+1565,2026-12-13 19:32:41,user33,192.0.2.42,LOGOUT,SUCCESS,Desktop,Linux,Mumbai,Session ended
+1566,2026-12-13 20:25:44,user31,203.0.113.40,LOGOUT,SUCCESS,Laptop,macOS,Nagpur,Session ended
+1567,2026-12-13 20:42:58,user29,192.0.2.38,LOGOUT,SUCCESS,Laptop,macOS,Delhi,Session ended
+1568,2026-12-14 07:24:51,user37,198.51.100.46,LOGIN,SUCCESS,Desktop,Linux,Nagpur,Session started
+1569,2026-12-14 08:24:31,user07,203.0.113.16,LOGIN,FAILED,Mobile,iOS,Nagpur,Sign-in rejected
+1570,2026-12-14 08:24:52,user07,203.0.113.16,LOGIN,FAILED,Mobile,iOS,Nagpur,Sign-in rejected
+1571,2026-12-14 08:25:15,user07,203.0.113.16,LOGIN,SUCCESS,Mobile,iOS,Nagpur,Session started
+1572,2026-12-14 08:43:14,user40,192.0.2.49,LOGIN,FAILED,Laptop,Windows,Indore,Sign-in rejected
+1573,2026-12-14 08:43:34,user40,192.0.2.49,login,Success,Laptop,Windows,Indore,Session started
+1574,2026-12-14 08:44:29,user07,203.0.113.16,FILE_ACCESS,SUCCESS,Mobile,iOS,Nagpur,Opened meeting notes
+1575,2026-12-14 09:07:13,user37,198.51.100.46,LOGOUT,SUCCESS,Desktop,Linux,Nagpur,Session ended
+1576,2026-12-14 09:38:01,user07,203.0.113.16,LOGOUT,SUCCESS,Mobile,iOS,Nagpur,Session ended
+1577,2026-12-14 10:08:13,user03,192.0.2.12,LOGIN,SUCCESS,Mobile,Android,Mumbai,
+1578,2026-12-14 10:25:47,user03,192.0.2.12,LOGOUT,SUCCESS,Mobile,Android,Mumbai,Session ended
+1579,2026-12-14 10:34:49,user40,192.0.2.49,LOGOUT,SUCCESS,Laptop,Windows,Indore,Session ended
+1580,2026-12-14 12:35:14,user04,198.51.100.13,LOGIN,SUCCESS,Mobile,iOS,Indore,Session started
+1581,14/12/2026 12:37,user04,198.51.100.13,FILE_ACCESS,SUCCESS,Mobile,iOS,Indore,Read inventory list
+1582,2026-12-14 13:17:47,user38,192.0.2.47,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1583,2026-12-14 13:17:56,user38,192.0.2.47,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1584,2026-12-14 13:18:12,user38,192.0.2.47,LOGIN,Success,Mobile,Android,Pune,Session started
+1585,2026-12-14 13:24:55,user06,203.0.113.15,LOGIN,FAILED,Laptop,Windows,Chennai,Sign-in rejected
+1586,2026-12-14 13:25:04,user06,203.0.113.15,login,SUCCESS,Laptop,Windows,Chennai,Session started
+1587,2026-12-14 13:32:45,user38,192.0.2.47,FILE_ACCESS,SUCCESS,Mobile,Android,Pune,Read inventory list
+1588,2026-12-14 14:06:54,user38,192.0.2.47,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1589,2026-12-14 14:08:49,user04,198.51.100.13,LOGOUT,SUCCESS,Mobile,iOS,Indore,Session ended
+1590,2026-12-14 14:12:22,user06,203.0.113.15,LOGOUT,SUCCESS,Laptop,Windows,Chennai,Session ended
+1591,2026-12-14 14:51:01,user05,192.0.2.14,LOGIN,FAILED,Desktop,Linux,Delhi,Sign-in rejected
+1592,2026-12-14 14:51:27,user05,192.0.2.14,LOGIN,FAILED,Desktop,Linux,Delhi,Sign-in rejected
+1593,2026-12-14 14:51:57,user05,192.0.2.14,LOGIN,SUCCESS,Desktop,Linux,Delhi,Session started
+1594,2026-12-14 14:53:11,user05,192.0.2.14,FILE_ACCESS,SUCCESS,Desktop,Linux,Delhi,Read inventory list
+1595,2026-12-14 15:37:53,user39,198.51.100.48,LOGIN,Success,Laptop,macOS,Mumbai,Session started
+1596,2026-12-14 15:48:26,user39,198.51.100.48,FILE_ACCESS,SUCCESS,Laptop,macOS,Mumbai,
+1597,2026-12-14 16:25:30,user05,192.0.2.14,LOGOUT,SUCCESS,Desktop,Linux,Delhi,Session ended
+1598,2026-12-14 17:03:52,user02,198.51.100.11,LOGIN,FAILED,Mobile,Android,Pune,Sign-in rejected
+1599,2026-12-14T17:04:09,user02,198.51.100.11,login,FAILED,Mobile,Android,Pune,Sign-in rejected
+1600,2026-12-14 17:04:42,user02,198.51.100.11,LOGIN,SUCCESS,Mobile,Android,Pune,Session started
+1601,2026-12-14 17:15:23,user01,192.0.2.10,LOGIN,SUCCESS,Laptop,Windows,Nagpur,Session started
+1602,2026-12-14 17:24:01,user02,198.51.100.11,PASSWORD_CHANGE,SUCCESS,Mobile,Android,Pune,Password updated
+1603,2026-12-14 17:24:25,user02,198.51.100.11,FILE_ACCESS,SUCCESS,Mobile,Android,Pune,Read inventory list
+1604,2026-12-14 17:25:39,user01,192.0.2.10,FILE_ACCESS,SUCCESS,Laptop,Windows,Nagpur,Opened meeting notes
+1605,2026-12-14 17:26:57,user39,198.51.100.48,LOGOUT,SUCCESS,Laptop,macOS,Mumbai,Session ended
+1606,2026-12-14 17:42:54,user02,198.51.100.11,LOGOUT,Success,Mobile,Android,Pune,Session ended
+1607,2026-12-14 17:52:09,user08,198.51.100.17,LOGIN,SUCCESS,Mobile,iOS,Pune,Session started
+1608,2026-12-14 18:11:40,user08,198.51.100.17,FILE_ACCESS,SUCCESS,Mobile,iOS,Pune,Read inventory list
+1609,2026-12-14 19:07:01,user01,192.0.2.10,LOGOUT,SUCCESS,Laptop,Windows,Nagpur,Session ended
+1610,2026-12-14 19:07:52,user08,198.51.100.17,LOGOUT,SUCCESS,Mobile,iOS,Pune,Session ended
+1611,2026-12-15 07:42:04,user14,198.51.100.23,LOGIN,FAILED,Desktop,Linux,Pune,Sign-in rejected
+1612,15/12/2026 07:42,user14,198.51.100.23,login,SUCCESS,Desktop,Linux,Pune,Session started
+1613,2026-12-15 07:48:42,user10,203.0.113.19,LOGIN,SUCCESS,Laptop,macOS,Indore,Session started
+1614,2026-12-15 08:00:33,user14,198.51.100.23,FILE_ACCESS,SUCCESS,Desktop,Linux,Pune,Viewed lab schedule
+1615,2026-12-15 08:01:03,user10,203.0.113.19,FILE_ACCESS,SUCCESS,,macOS,Indore,Read inventory list
+1616,2026-12-15 08:50:53,user09,198.51.100.18,LOGIN,FAILED,Mobile,iOS,Mumbai,Sign-in rejected
+1617,2026-12-15 08:51:08,user09,198.51.100.18,LOGIN,Failed,Mobile,iOS,Mumbai,Sign-in rejected
+1618,2026-12-15 08:51:33,user09,198.51.100.18,LOGIN,SUCCESS,Mobile,iOS,Mumbai,Session started
+1619,2026-12-15 08:58:43,user09,198.51.100.18,PASSWORD_CHANGE,SUCCESS,Mobile,iOS,Mumbai,Password updated
+1620,2026-12-15 09:16:01,user19,198.51.100.28,LOGIN,SUCCESS,Laptop,macOS,Nagpur,Session started
+1621,2026-12-15 09:19:38,user10,203.0.113.19,LOGOUT,SUCCESS,Laptop,macOS,Indore,Session ended
+1622,2026-12-15 09:29:15,user19,198.51.100.28,FILE_ACCESS,SUCCESS,Laptop,macOS,Nagpur,Viewed lab schedule
+1623,2026-12-15 09:32:01,user14,198.51.100.23,LOGOUT,SUCCESS,Desktop,Linux,Pune,Session ended
+1624,2026-12-15 09:34:35,user19,198.51.100.28,LOGOUT,SUCCESS,Laptop,macOS,Nagpur,Session ended
+1625,2026-12-15 09:48:26,user17,198.51.100.26,login,SUCCESS,Laptop,macOS,Delhi,Session started
+1626,2026-12-15 09:56:59,user09,198.51.100.18,LOGOUT,SUCCESS,Mobile,iOS,Mumbai,Session ended
+1627,2026-12-15 10:02:00,user17,198.51.100.26,FILE_ACCESS,SUCCESS,Laptop,macOS,Delhi,Opened meeting notes
+1628,2026-12-15 10:55:34,user17,198.51.100.26,LOGOUT,Success,Laptop,macOS,Delhi,Session ended
+1629,2026-12-15 12:11:24,user16,192.0.2.25,LOGIN,FAILED,Laptop,macOS,Indore,Sign-in rejected
+1630,2026-12-15 12:11:47,user16,192.0.2.25,LOGIN,SUCCESS,Laptop,macOS,Indore,Session started
+1631,2026-12-15 12:22:03,user16,192.0.2.25,PASSWORD_CHANGE,SUCCESS,Laptop,macOS,Indore,Password updated
+1632,2026-12-15 12:22:37,user16,192.0.2.25,FILE_ACCESS,SUCCESS,Laptop,macOS,Indore,Read inventory list
+1633,2026-12-15 13:30:33,user13,203.0.113.22,LOGIN,SUCCESS,Laptop,Windows,Nagpur,Session started
+1634,2026-12-15 13:34:48,user13,203.0.113.22,FILE_ACCESS,SUCCESS,,Windows,Nagpur,Opened meeting notes
+1635,2026-12-15 13:36:50,user16,192.0.2.25,LOGOUT,SUCCESS,Laptop,macOS,Indore,Session ended
+1636,2026-12-15 14:18:06,user13,203.0.113.22,LOGOUT,SUCCESS,Laptop,Windows,Nagpur,Session ended
+1637,2026-12-15 14:52:45,user12,192.0.2.21,LOGIN,SUCCESS,Mobile,iOS,Chennai,Session started
+1638,2026-12-15T15:58:59,user12,192.0.2.21,logout,SUCCESS,Mobile,iOS,Chennai,Session ended
+1639,2026-12-15 16:05:30,user20,192.0.2.29,LOGIN,Success,Mobile,Android,Pune,Session started
+1640,2026-12-15 16:19:05,user11,198.51.100.20,LOGIN,FAILED,Mobile,Android,Delhi,Sign-in rejected
+1641,2026-12-15 16:19:37,user11,198.51.100.20,LOGIN,FAILED,Mobile,Android,Delhi,Sign-in rejected
+1642,2026-12-15 16:19:46,user11,198.51.100.20,LOGIN,FAILED,Mobile,Android,Delhi,Sign-in rejected
+1643,15/12/2026 16:20,user11,198.51.100.20,LOGIN,FAILED,Mobile,Android,Delhi,Sign-in rejected
+1644,2026-12-15 16:20:47,user11,198.51.100.20,ACCOUNT_LOCK,SUCCESS,Mobile,Android,Delhi,Account temporarily locked
+1645,2026-12-15 16:20:58,user20,192.0.2.29,FILE_ACCESS,SUCCESS,Mobile,Android,Pune,Viewed lab schedule
+1646,2026-12-15 17:37:55,user15,203.0.113.24,LOGIN,FAILED,Laptop,Windows,Mumbai,Sign-in rejected
+1647,2026-12-15 17:38:08,user15,203.0.113.24,LOGIN,FAILED,Laptop,Windows,Mumbai,Sign-in rejected
+1648,2026-12-15 17:38:43,user15,203.0.113.24,LOGIN,SUCCESS,Laptop,Windows,Mumbai,Session started
+1649,2026-12-15 17:55:16,user20,192.0.2.29,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1649,2026-12-15 17:55:16,user20,192.0.2.29,LOGOUT,SUCCESS,Mobile,Android,Pune,Session ended
+1650,2026-12-15 18:40:18,user18,203.0.113.27,LOGIN,Success,Mobile,Android,Chennai,Session started
+1651,2026-12-15 19:26:01,user15,203.0.113.24,logout,SUCCESS,Laptop,Windows,Mumbai,Session ended
+1652,2026-12-15 20:01:45,user18,203.0.113.27,LOGOUT,SUCCESS,Mobile,Android,Chennai,Session ended
