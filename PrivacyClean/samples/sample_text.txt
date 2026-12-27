@@ -1,0 +1,10 @@
+Hello, team!
+
+Please send the fictional training worksheet to alex@example.com.
+For the demonstration, use the synthetic phone 0000000001.
+
+A second copy can go to training@example.org.
+The sample reference is 2026-104; the long record ID is 123456789012.
+For the India-format example, contact +91 0000000002.
+
+Names and references in this document are fictional. Review all text before sharing.

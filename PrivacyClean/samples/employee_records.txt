@@ -1,0 +1,16 @@
+Employee ID | Name | Department | Email | Phone | Designation
+E0001 | Avery Vale | Support | employee01@example.org | +91 0000000201 | Associate
+E0002 | Jordan Brook | Training | employee02@example.org | +91 0000000202 | Coordinator
+E0003 | Riley Cedar | Operations | employee03@example.org | +91 0000000203 | Analyst
+E0004 | Morgan Lake | Research | employee04@example.org | +91 0000000204 | Assistant
+E0005 | Casey Meadow | Design | employee05@example.org | +91 0000000205 | Specialist
+E0006 | Taylor Stone | Support | employee06@example.org | +91 0000000206 | Associate
+E0007 | Robin Reed | Training | employee07@example.org | +91 0000000207 | Coordinator
+E0008 | Skyler River | Operations | employee08@example.org | +91 0000000208 | Analyst
+E0009 | Quinn Wren | Research | employee09@example.org | +91 0000000209 | Assistant
+E0010 | Cameron Fern | Design | employee10@example.org | +91 0000000210 | Specialist
+E0011 | Jamie Ash | Support | employee11@example.org | +91 0000000211 | Associate
+E0012 | Reese Pine | Training | employee12@example.org | +91 0000000212 | Coordinator
+E0013 | Drew Hill | Operations | employee13@example.org | +91 0000000213 | Analyst
+E0014 | Rowan Moon | Research | employee14@example.org | +91 0000000214 | Assistant
+E0015 | Sage Oak | Design | employee15@example.org | +91 0000000215 | Specialist

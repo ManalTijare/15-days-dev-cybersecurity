@@ -1,0 +1,21 @@
+Customer ID | Name | Email | Phone | City
+C0001 | Avery Vale | customer01@example.com | 0000000101 | Sampleton
+C0002 | Jordan Brook | customer02@example.com | 0000000102 | Demo Nagar
+C0003 | Riley Cedar | customer03@example.com | 0000000103 | Fiction Bay
+C0004 | Morgan Lake | customer04@example.com | 0000000104 | Mock Valley
+C0005 | Casey Meadow | customer05@example.com | 0000000105 | Example City
+C0006 | Taylor Stone | customer06@example.com | 0000000106 | Sampleton
+C0007 | Robin Reed | customer07@example.com | 0000000107 | Demo Nagar
+C0008 | Skyler River | customer08@example.com | 0000000108 | Fiction Bay
+C0009 | Quinn Wren | customer09@example.com | 0000000109 | Mock Valley
+C0010 | Cameron Fern | customer10@example.com | 0000000110 | Example City
+C0011 | Jamie Ash | customer11@example.com | 0000000111 | Sampleton
+C0012 | Reese Pine | customer12@example.com | 0000000112 | Demo Nagar
+C0013 | Drew Hill | customer13@example.com | 0000000113 | Fiction Bay
+C0014 | Rowan Moon | customer14@example.com | 0000000114 | Mock Valley
+C0015 | Sage Oak | customer15@example.com | 0000000115 | Example City
+C0016 | Alex Dale | customer16@example.com | 0000000116 | Sampleton
+C0017 | Ari Moss | customer17@example.com | 0000000117 | Demo Nagar
+C0018 | Emery Grove | customer18@example.com | 0000000118 | Fiction Bay
+C0019 | Blair Birch | customer19@example.com | 0000000119 | Mock Valley
+C0020 | Finley Cloud | customer20@example.com | 0000000120 | Example City

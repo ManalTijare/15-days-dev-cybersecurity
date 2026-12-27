@@ -1,0 +1,84 @@
+Fictional support ticket transcripts (training only)
+
+TICKET T0001 — Avery Vale
+Contact: ticket01@example.net
+Callback: 0000000301
+Message: Cannot find the training document.
+
+TICKET T0002 — Jordan Brook
+Contact: ticket02@example.net
+Callback: 0000000302
+Notes:
+  Demo order status is unclear.
+
+TICKET T0003 — Riley Cedar
+Contact: ticket03@example.net
+Callback: 0000000303
+Message: The sample feedback form did not open.
+
+TICKET T0004 — Morgan Lake
+Contact: ticket04@example.net
+Callback: 0000000304
+Notes:
+  Need help locating a fictional receipt.
+
+TICKET T0005 — Casey Meadow
+Contact: ticket05@example.net
+Callback: 0000000305
+Message: The practice account label is misspelled.
+
+TICKET T0006 — Taylor Stone
+Contact: ticket06@example.net
+Callback: 0000000306
+Notes:
+  Cannot find the training document.
+
+TICKET T0007 — Robin Reed
+Contact: ticket07@example.net
+Callback: 0000000307
+Message: Demo order status is unclear.
+
+TICKET T0008 — Skyler River
+Contact: ticket08@example.net
+Callback: 0000000308
+Notes:
+  The sample feedback form did not open.
+
+TICKET T0009 — Quinn Wren
+Contact: ticket09@example.net
+Callback: 0000000309
+Message: Need help locating a fictional receipt.
+
+TICKET T0010 — Cameron Fern
+Contact: ticket10@example.net
+Callback: 0000000310
+Notes:
+  The practice account label is misspelled.
+
+TICKET T0011 — Jamie Ash
+Contact: ticket11@example.net
+Callback: 0000000311
+Message: Cannot find the training document.
+
+TICKET T0012 — Reese Pine
+Contact: ticket12@example.net
+Callback: 0000000312
+Notes:
+  Demo order status is unclear.
+
+TICKET T0013 — Drew Hill
+Contact: ticket13@example.net
+Callback: 0000000313
+Message: The sample feedback form did not open.
+
+TICKET T0014 — Rowan Moon
+Contact: ticket14@example.net
+Callback: 0000000314
+Notes:
+  Need help locating a fictional receipt.
+
+TICKET T0015 — Sage Oak
+Contact: ticket15@example.net
+Callback: 0000000315
+Message: The practice account label is misspelled.
+
