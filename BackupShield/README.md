@@ -139,6 +139,27 @@ There is nothing to install from requirements.txt.
 Storage is relative to the application directory, while user-entered relative
 source paths are interpreted from the current working directory. The tool
 rejects sources that would include or reside in its storage directories.
+## Safe Backup and Restore Practices
+
+Backups should be treated as sensitive copies of the original data.
+
+### Before creating a backup
+- Back up only files and folders you are authorized to copy.
+- Check available disk space before copying large folders.
+- Keep backup storage in a trusted location.
+- Remember that this project creates unencrypted local copies.
+
+### Before restoring
+- Always restore into a new location.
+- Never assume a restored copy is identical without checking it.
+- Inspect the restored files before using them.
+- Keep the original source and completed backup unchanged until recovery is verified.
+
+### Important limitations
+- A backup on the same device may be lost if that device fails.
+- Local backups do not independently protect against ransomware, theft or physical damage.
+- Anyone with access to the backup storage may be able to read its contents.
+- This educational tool does not provide encryption, integrity verification or automatic retention.
 
 ## Test the project
 
